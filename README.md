@@ -1,89 +1,61 @@
-<!-- ---------------------------------------------------------------------------------------------------------------------------------------------------- -->
+<img src="./assets/banner.svg" width="100%" alt="Hi, I'm Miguel Cruz. I build AI agents and full-stack products.">
 
-<img width="1584" height="396" alt="Image" src="https://github.com/user-attachments/assets/6d5d1963-8f43-4dee-ac29-2b2886e17325" />
-<!-- ---------------------------------------------------------------------------------------------------------------------------------------------------- -->
+<p align="center">
 
-## Social-Media 🥷
+[![Portfolio](https://img.shields.io/badge/Portfolio-121212?style=for-the-badge&logoColor=white)](https://miguelcruz.vercel.app/en)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-121212?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/miguelcr4/)
+[![Gmail](https://img.shields.io/badge/Gmail-121212?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:cruzmiguelangel858@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-121212?style=for-the-badge&logo=instagram&logoColor=FF5FA2)](https://www.instagram.com/ngl.mike/)
+[![TikTok](https://img.shields.io/badge/TikTok-121212?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@rzzaike?lang=es)
+[![X](https://img.shields.io/badge/X-121212?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Miguel25733629)
+[![Twitch](https://img.shields.io/badge/Twitch-121212?style=for-the-badge&logo=twitch&logoColor=C8A8FF)](https://www.twitch.tv/thejulessx)
+[![Facebook](https://img.shields.io/badge/Facebook-121212?style=for-the-badge&logo=facebook&logoColor=5CCBFF)](https://www.facebook.com/profile.php?id=100025867424475)
+[![LeetCode](https://img.shields.io/badge/LeetCode-121212?style=for-the-badge&logo=leetcode&logoColor=FFC533)](https://leetcode.com/u/nova-cz/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-121212?style=for-the-badge&logo=codeforces&logoColor=5CCBFF)](https://codeforces.com/profile/Rzzaike)
+[![HackerRank](https://img.shields.io/badge/HackerRank-121212?style=for-the-badge&logo=hackerrank&logoColor=C3F05A)](https://www.hackerrank.com/profile/miguelnglcruz)
 
-<!-- Social section -->
-[![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white)](https://www.tiktok.com/@rzzaike?lang=es)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](cruzmiguelangel858@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miguelcr4/)
-[![X](https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/Miguel25733629)
-[![Twitch](https://img.shields.io/badge/Twitch-9347FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/thejulessx)
-[![Codewars](https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=grey)](https://codeforces.com/profile/Rzzaike)
-[![Hackerrank](https://img.shields.io/badge/-Hackerrank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white)](https://www.hackerrank.com/profile/miguelnglcruz)
-[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06)](https://leetcode.com/u/nova-cz/)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/ngl.mike/)
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/profile.php?id=100025867424475)
-<!-- ---------------------------------------------------------------------------------------------------------------------------------------------------- -->
-## About me 👨‍💻
-
-- 🗣️ **English:** English C1.
-  
-- ☁️ I am in a learning stage. Therefore, I am currently learning **FastAPI, Backend, PostgreSQL**.
-
-- 📫 Feel free to contact me at **cruzmiguelangel858@gmail.com**.
-
-- 📚 Computer Science student.
-
-- 📱 I enjoy creating content about my journey studying Computer Science.
-
-<!-- ---------------------------------------------------------------------------------------------------------------------------------------------------- -->
-## Technologies 💻
-
-### 📋 Languages
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-
-
-### 📚 Frameworks, Platforms and Libraries
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![TailwindCss](https://img.shields.io/badge/TailwindCss-ffffff?logo=tailwindcss&style=flat&color=eef3f3&logoColor=06B6D4)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
-
-### 💾 Databases
-![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
-
-### 🎛️ Operating System
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Lubuntu](https://img.shields.io/badge/-Lubuntu-%230065C2?style=for-the-badge&logo=lubuntu&logoColor=white)
-
-### 🎨 Design
-
-![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-
-## Most Used Languages
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nova-cz&layout=compact)
-
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=nova-cz&show_icons=true&theme=radical)
-
-
-<!-- ---------------------------------------------------------------------------------------------------------------------------------------------------- -->
-## Snake Game
-
-<p align = "center">
-	<img src = "https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg?" alt = "Snake Game"/>
 </p>
 
-<!-- ---------------------------------------------------------------------------------------------------------------------------------------------------- -->
+## About me
 
+- 🤖 I'm specializing in **AI agents** and in putting AI to work inside real products.
+- 💼 At **Goalpost Group** I've designed and deployed **8+ voice and chat agents** for clients in healthcare, energy, wellness and industrial consulting.
+- 🎓 Computer Science Engineering student at **BUAP**, in Puebla, Mexico.
+- 🌱 Currently going deeper into **FastAPI, backend and PostgreSQL**.
+- 🗣️ **English:** C1. **Spanish:** native.
+- 📱 I create content about my journey studying Computer Science.
+- 📫 Write to me at **[cruzmiguelangel858@gmail.com](mailto:cruzmiguelangel858@gmail.com)**.
 
+## How I build agents
+
+<img src="./assets/agents.svg" width="100%" alt="How my agents work: voice, chat and website widget connected to a knowledge base, CRM and automations">
+
+## Awards
+
+<p align="center">
+  <a href="https://miguelcruz.vercel.app/en/works/aquabi"><img src="./assets/award-upaep.svg" width="49%" alt="2nd place, UPAEP Business Intelligence Hackathon 2026, AquaBI"></a>
+  <a href="https://miguelcruz.vercel.app/en/works/pawalert"><img src="./assets/award-fepro.svg" width="49%" alt="2nd place, FEPRO BUAP 2026, PawAlert"></a>
+  <a href="https://miguelcruz.vercel.app/en/works/agrocebada"><img src="./assets/award-agrocebada.svg" width="49%" alt="3rd place of 122 teams, Reto AgroCebada 2026 by FIRA"></a>
+  <a href="https://miguelcruz.vercel.app/en/works/tlamatia"><img src="./assets/award-digieduhack.svg" width="49%" alt="3rd place, DigiEduHack 2025, TlamatIA"></a>
+  <a href="https://miguelcruz.vercel.app/en#about"><img src="./assets/award-icpc.svg" width="49%" alt="National finalist, ICPC Mexico Finals 2025"></a>
+  <a href="https://miguelcruz.vercel.app/en#about"><img src="./assets/award-fepro2024.svg" width="49%" alt="2nd place in competitive programming, FEPRO 2024"></a>
+</p>
+
+## Tech stack
+
+<p align="center">
+  <img src="./assets/stack-ai.svg" width="100%" alt="AI agents and automation: Claude, Gemini, GoHighLevel, Zapier, WhatsApp, OpenCV, scikit-learn, Pandas, Streamlit">
+  <img src="./assets/stack-languages.svg" width="100%" alt="Languages: Python, TypeScript, JavaScript, C++, C, Java, Swift">
+  <img src="./assets/stack-web.svg" width="100%" alt="Web and mobile: Next.js, React, React Native, Expo, Vue, Tailwind, FastAPI, Django, Node.js, Angular, Bootstrap, Vite, WordPress, Shopify">
+  <img src="./assets/stack-data.svg" width="100%" alt="Data and infrastructure: Supabase, PostgreSQL, MySQL, MongoDB, Firebase, Appwrite, Docker, Vercel, Railway, Git, Linux, Lubuntu">
+  <img src="./assets/stack-design.svg" width="100%" alt="Design and hardware: Figma, Canva, Lightroom, Arduino">
+</p>
+
+## Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nova-cz/nova-cz/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/nova-cz/nova-cz/output/snake.svg" width="100%" alt="A snake eating my GitHub contributions">
+  </picture>
+</p>
